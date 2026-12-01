@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store
+
+# MikroC IDE temporary / debug artifacts
+*.bmk
+*.brk
+*.dbg
+*.dct
+*.dlt
+*.lst
+*.emcl
+*.cp
+*.c.ini
+*.user.dic
+*_callertable.txt
+PIC32 Code 2/*.log
